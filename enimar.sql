@@ -2,6 +2,7 @@ DROP DATABASE IF EXISTS enimar;
 CREATE DATABASE IF NOT EXISTS enimar;
 USE enimar;
 
+categoria
 CREATE TABLE categoria (
     id_categoria INT AUTO_INCREMENT PRIMARY KEY,
     nombre VARCHAR(50) NOT NULL,
