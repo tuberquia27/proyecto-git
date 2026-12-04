@@ -9,6 +9,7 @@ CREATE TABLE categoria (
     descripcion VARCHAR(200) NOT NULL
 );
 
+proveedor
 CREATE TABLE proveedor (
     id_proveedor INT AUTO_INCREMENT PRIMARY KEY,
     empresa VARCHAR(100) NOT NULL,
