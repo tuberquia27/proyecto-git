@@ -18,6 +18,7 @@ CREATE TABLE proveedor (
     direccion VARCHAR(100) NOT NULL
 );
 
+producto
 CREATE TABLE producto (
     id_producto INT AUTO_INCREMENT PRIMARY KEY,
     nombre VARCHAR(100) NOT NULL,
